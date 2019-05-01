@@ -8,7 +8,7 @@ Hiện nay rất nhiều doanh nghiệp lựa chọn áo thun làm đồng phụ
 
 - Cuối cùng quan trọng nhất là phải tìm được địa điểm làm đồng phục uy tín, chất lượng. Và đừng quên rằng hãy thống nhất chắc chắn về giá cả, hợp đồng đầy đủ nhé!
 
-Để không phải lo lắng về những vấn đề đó thì hãy đến **[Đồng phục Hội An](https://www.bici.vn/dia-chi-dong-phuc-ao-lop-hoi-an-quang-nam/)** để được đáp ứng tốt nhất những nhu cầu của bạn. 
+Để không phải lo lắng về những vấn đề đó thì hãy đến **[Đồng phục Hội An](https://www.bici.vn/n/dia-chi-dong-phuc-ao-lop-hoi-an-quang-nam.html)** để được đáp ứng tốt nhất những nhu cầu của bạn. 
 
 Hotline: 0905 01 68 01 - 0905 79 70 71
 
