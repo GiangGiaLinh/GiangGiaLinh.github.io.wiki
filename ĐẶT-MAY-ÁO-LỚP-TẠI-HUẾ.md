@@ -4,7 +4,7 @@ Những năm tháng thanh xuân trôi qua nhanh như một cơn gió thổi, ch�
 
 Lớp bạn đã có áo lớp chưa nhỉ? Cùng tạo ra chiếc áo lớp mà chỉ riêng lớp mình mới có, chiếc áo lớp mà mãi sau này dù trưởng thành rồi bạn vẫn sẽ còn lưu giữ nơi kí ức.
 
-BiCi là công ty chuyên về may mặc in ấn áo thun đồng phục, áo lớp đà nẵng, [áo lớp huế](https://www.bici.vn/dia-chi-lam-dong-phuc-ao-lop-hue/) , quảng nam,...
+BiCi là công ty chuyên về may mặc in ấn áo thun đồng phục, áo lớp đà nẵng, [áo lớp huế](https://www.bici.vn/n/dia-chi-lam-dong-phuc-ao-lop-hue.html) , quảng nam,...
 
 Hotline: 0905797071 - 0905016801
 
