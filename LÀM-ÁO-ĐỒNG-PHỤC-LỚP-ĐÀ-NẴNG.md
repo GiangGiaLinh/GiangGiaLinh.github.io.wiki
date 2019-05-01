@@ -8,7 +8,7 @@ Cùng mặc áo lớp sẽ tạo ra hình ảnh đồng nhất đẹp đẽ, t�
 
 Vậy còn đợi gì nữa mà không làm áo lớp cho tập thể của mình nhỉ? Liên hệ với chúng tớ để đặt hàng nhé.
 
-BiCi là **[xưởng in áo lớp đà nẵng](https://www.bici.vn/ao-lop-da-nang/)** uy tín, chất lượng với kiểu dáng, bảng màu đa dạng, miễn phí tư vấn thiết kế.
+BiCi là công ty **[in áo lớp đà nẵng](https://www.bici.vn/n/ao-lop-da-nang.html)** uy tín, chất lượng với kiểu dáng, bảng màu đa dạng, miễn phí tư vấn thiết kế.
 
 Hotline: 0905797071 - 0905016801
 
