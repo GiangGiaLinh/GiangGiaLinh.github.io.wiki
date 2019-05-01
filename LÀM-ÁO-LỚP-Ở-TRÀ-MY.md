@@ -10,7 +10,7 @@ Mẫu mã và in thêu đẹp: Áo form đẹp, hình in sắc nét,không bong 
 
 Áo không bị gò bó, thuận tiện: form áo chuẩn như bảng size áo đã cung cấp, tạo sự thoải mái,thuận tiện
 
-[Đồng phục Trà My](https://www.bici.vn/ao-dong-phuc-ao-lop-bac-tra-my/) là địa điểm may mặc in ấn áo thun đồng phục của công ty`TNHH BiCi Center, là địa điểm đáng tin cậy, chất lượng với giá cả cạnh tranh.
+[Đồng phục Trà My](https://www.bici.vn/n/ao-dong-phuc-ao-lop-bac-tra-my.html) là địa điểm may mặc in ấn áo thun đồng phục của công ty`TNHH BiCi Center, là địa điểm đáng tin cậy, chất lượng với giá cả cạnh tranh.
 
 Hotline: 0905797071 - 0905016801
 
