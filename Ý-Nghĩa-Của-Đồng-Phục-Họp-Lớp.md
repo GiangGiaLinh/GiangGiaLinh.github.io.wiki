@@ -1,4 +1,4 @@
-Với tất cả mọi người thì có lẽ mẫu đồng phục họp lớp đẹp chính là những những mẫu áo ý nghĩa gắn liền với ngày họp mặt bạn bè thân thương. Cùng đọc ngay những thông tin dưới đây để biết thêm về trang phục này bạn nhé!
+Với tất cả mọi người thì có lẽ [đồng phục họp lớp](https://github.com/GiangGiaLinh/GiangGiaLinh.github.io/wiki/%C3%9D-Ngh%C4%A9a-C%E1%BB%A7a-%C4%90%E1%BB%93ng-Ph%E1%BB%A5c-H%E1%BB%8Dp-L%E1%BB%9Bp) đẹp chính là những những mẫu áo ý nghĩa gắn liền với ngày họp mặt bạn bè thân thương. Cùng đọc ngay những thông tin dưới đây để biết thêm về trang phục này bạn nhé!
 
 Áo họp lớp dành cho nhiều lứa tuổi khác nhau; sử dụng trong các sự kiện gặp mặt của một tập thể đã từng một thời gắn bó trong cùng một mái trường. Đó có thể là cấp một, cấp hai, cấp ba, cao đẳng, đại học hay một khóa nghiệp vụ nào đó...
 
