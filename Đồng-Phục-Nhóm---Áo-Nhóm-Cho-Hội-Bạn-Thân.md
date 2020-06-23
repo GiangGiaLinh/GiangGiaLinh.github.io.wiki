@@ -1,4 +1,4 @@
-Đồng phục nhóm là sản phẩm mà hầu hết các nhóm bạn thân đều muốn sở hữu một mẫu áo nhóm đẹp để diện cùng nhau. Nếu đây cũng là điều mà bạn và nhóm của mình quan tâm, hãy đọc ngay những thông tin chia sẻ bên dưới đây nhé!
+[Đồng phục nhóm](https://github.com/GiangGiaLinh/GiangGiaLinh.github.io/wiki/%C4%90%E1%BB%93ng-Ph%E1%BB%A5c-Nh%C3%B3m---%C3%81o-Nh%C3%B3m-Cho-H%E1%BB%99i-B%E1%BA%A1n-Th%C3%A2n) là sản phẩm mà hầu hết các nhóm bạn thân đều muốn sở hữu một mẫu áo nhóm đẹp để diện cùng nhau. Nếu đây cũng là điều mà bạn và nhóm của mình quan tâm, hãy đọc ngay những thông tin chia sẻ bên dưới đây nhé!
 
 ## Sử dụng đồng phục nhóm để làm gì?
 Đồng phục nhóm được sử dụng với nhiều mục đích khác nhau tùy thuộc vào nhu cầu của từng người. Trong đó, chúng ta có thể nhắc đến một số mục đích sử dụng chính như sau:
