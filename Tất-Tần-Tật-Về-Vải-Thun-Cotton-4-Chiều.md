@@ -1,4 +1,4 @@
-Vải thun cotton 4 là gì? Loai vải này có ưu nhược điểm như thế nào mà lại được thị trường sử dụng nhiều đến vậy? Tất cả những thắc mắc của bạn sẽ được giải đáp trong bài viết này. Đọc ngay nhé!
+[Vải thun cotton 4 chiều là gì?](https://github.com/GiangGiaLinh/GiangGiaLinh.github.io/wiki/T%E1%BA%A5t-T%E1%BA%A7n-T%E1%BA%ADt-V%E1%BB%81-V%E1%BA%A3i-Thun-Cotton-4-Chi%E1%BB%81u) Loai vải này có ưu nhược điểm như thế nào mà lại được thị trường sử dụng nhiều đến vậy? Tất cả những thắc mắc của bạn sẽ được giải đáp trong bài viết này. Đọc ngay nhé!
 
 ## Cotton 4 Chiều Là Gì?
 ✔ Trong may mặc nói chung là ngành công nghiệp thời trang nói riêng có rất nhiều các loại vải được sử dụng và trở nên rất quen thuộc với mọi người như: vải cotton (100%, 65/35, 35/65..), vải kaki, vải cá sấu... Nhưng nếu đánh giá chất liệu được yêu thích và phổ biến nhất có lẽ cotton 4 chiều xứng danh hạng nhất.
