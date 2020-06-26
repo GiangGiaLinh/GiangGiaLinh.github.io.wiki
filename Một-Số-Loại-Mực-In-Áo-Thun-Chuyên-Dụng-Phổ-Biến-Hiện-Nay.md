@@ -1,4 +1,4 @@
-Mực in áo thun chuyên dụng có những loại nào? Mời bạn cùng theo dõi những thông tin dưới đây để có kiến thức hữu ích cho mình bạn nhé!
+[Mực in áo thun chuyên dụng](https://github.com/GiangGiaLinh/GiangGiaLinh.github.io/wiki/M%E1%BB%99t-S%E1%BB%91-Lo%E1%BA%A1i-M%E1%BB%B1c-In-%C3%81o-Thun-Chuy%C3%AAn-D%E1%BB%A5ng-Ph%E1%BB%95-Bi%E1%BA%BFn-Hi%E1%BB%87n-Nay) có những loại nào? Mời bạn cùng theo dõi những thông tin dưới đây để có kiến thức hữu ích cho mình bạn nhé!
 
 ## Các Loại Mực In Áo Thun Đồng Phục Phổ Biến Hiện Nay
 ✔ Trong in ấn may mặc hiện nay có 5 loại mực in áo thun thông dụng nhất như:
@@ -83,6 +83,8 @@ Thử nghiệm sản phẩm vải sau in:
 * Giặt riêng áo màu với áo trắng để không làm lem màu.
 * Không phơi áo trực tiếp dưới ánh nắng mặt trời, chọn những nơi thoáng mát vì nhiệt độ quá cao sẽ làm áo nhanh bị phai màu và giảm tuổi thọ của hình in.
 * Khi phơi áo nên lộn trái mặt áo, tránh để 2 mặt hình in tiếp xúc với nhau khiến chúng dễ bị dính lại.
+
 Khi ủi cần lộn mặt trái áo để không làm bong tróc hình in. Trên đây là tổng hợp những loại mực in áo thun đồng phục được dùng phổ biến nhất hiện nay. Hi vọng có thể mang đến nhữn thông tin hữu ích nhất cho bạn. Đồng hành cùng Xưởng in đồng phục chúng tôi để cập nhật thêm nhiều thông tin hữu ích khác bạn nhé!
+
 Nguồn: [https://www.bici.vn/n/cac-loai-muc-in-ao-thun-dong-phuc.html](https://www.bici.vn/n/cac-loai-muc-in-ao-thun-dong-phuc.html)
 
