@@ -1,4 +1,4 @@
-Vật dụng cần thiết phải có khi thực hiện kỹ thuật in lụa chính là những chiếc khung in. Vậy bạn có biết khung in lụa là gì? Có những loại khung in lụa nào không? Cùng đọc ngay những chia sẻ dưới đây để có kiến thức hữu ích cho mình nhé!
+Vật dụng cần thiết phải có khi thực hiện kỹ thuật in lụa chính là những chiếc khung in. Vậy bạn có biết [khung in lụa là gì](https://github.com/GiangGiaLinh/GiangGiaLinh.github.io/wiki/Nh%E1%BB%AFng-%C4%90i%E1%BB%81u-B%E1%BA%A1n-N%C3%AAn-Bi%E1%BA%BFt-V%E1%BB%81-Khung-In-L%E1%BB%A5a)? Có những loại khung in lụa nào không? Cùng đọc ngay những chia sẻ dưới đây để có kiến thức hữu ích cho mình nhé!
 
 ## Khung In Lụa Là Gì?
 ✔ Khung in lụa được dùng để căn lụa làm chế bản lụa và in lụa, là công cụ vô cùng cần thiết trong in lụa. Hình ảnh của khung lụa gần giống như khung tranh hình chữ nhật và có những đặc điểm sau:
