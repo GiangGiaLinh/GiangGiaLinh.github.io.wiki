@@ -1,4 +1,4 @@
-Lí do nào mà dòng áo thun polo luôn nhận được nhiều cảm tình của thị trường cùng các tín đồ thời trang như vậy? Cùng tìm hiểu chi tiết ngay về loại áo này bạn nhé!  
+Lí do nào mà dòng [áo thun polo](https://github.com/GiangGiaLinh/GiangGiaLinh.github.io/wiki/T%C3%ACm-Hi%E1%BB%83u-Chi-Ti%E1%BA%BFt-V%E1%BB%81-Ki%E1%BB%83u-%C3%81o-Polo) luôn nhận được nhiều cảm tình của thị trường cùng các tín đồ thời trang như vậy? Cùng tìm hiểu chi tiết ngay về loại áo này bạn nhé!  
 
 ## Áo Polo Là Gì
 Áo polo là loại áo có cổ hay cụ thể hơn là kiểu áo cổ gập với một tên gọi khác là áo phông polo. Áo thun polo được may bằng chất liệu vải thun co giãn, sở hữu khả năng thấm hút mồ hôi tốt, đem đến cho người mặc sự thoải mái, dễ chịu và thông thoáng.
