@@ -5,7 +5,6 @@ Thâm kim chính là hiện tượng trên bề mặt quần áo xuất hiện n
 
 Trước khi muốn tìm được giải pháp khắc phục tình trạng này, bạn cần biết được những nguyên nhân dẫn đến tình trạng vết thâm kim xuất hiện. Nhờ đó việc tìm cách khắc phục để loại bỏ vết thâm kim sẽ dễ dàng hơn.
 
-## Cách tẩy vết thâm kim trên quần áo màu
 Có 3 nguyên nhân chính dẫ đến tình trạng thâm kim xuất hiện trên quần áo:
 
 * Mồ hôi có thể tiết ra làm cho áo quần bị ẩm ướt
