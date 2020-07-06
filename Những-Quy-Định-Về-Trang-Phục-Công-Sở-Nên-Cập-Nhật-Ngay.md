@@ -1,4 +1,4 @@
-Việc nắm bắt được những quy định về trang phục công sở sẽ giúp cho bạn cùng đồng nghiệp của mình luôn ăn vận đúng và đẹp đến nơi làm việc. Còn chần chừ gì nữa mà không đọc ngay những thông tin chia sẻ dưới đây chứ!
+Việc nắm bắt được [những quy định về trang phục công sở](https://github.com/GiangGiaLinh/GiangGiaLinh.github.io/wiki/Nh%E1%BB%AFng-Quy-%C4%90%E1%BB%8Bnh-V%E1%BB%81-Trang-Ph%E1%BB%A5c-C%C3%B4ng-S%E1%BB%9F-N%C3%AAn-C%E1%BA%ADp-Nh%E1%BA%ADt-Ngay) sẽ giúp cho bạn cùng đồng nghiệp của mình luôn ăn vận đúng và đẹp đến nơi làm việc. Còn chần chừ gì nữa mà không đọc ngay những thông tin chia sẻ dưới đây chứ!
 
 ## Quy Định Về Trang Phục Công Sở Của Các Doanh Nghiệp Hiện Nay
 Nói đến Quy định về trang phục công sở, mỗi công ty doanh nghiệp sẽ áp dụng những quy định riêng biệt, dưới đây là một số quy định mà bạn có thể biết:
