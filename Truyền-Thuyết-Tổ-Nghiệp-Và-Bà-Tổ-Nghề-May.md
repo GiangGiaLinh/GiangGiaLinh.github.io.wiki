@@ -1,4 +1,4 @@
-Giỗ Tổ diễn ra vào ngày nào thì hầu như mọi người trong ngành hay ngoài ngành đều biết. Tuy nhiên, trên thực tế rất ít ai biết được nguồn gốc lễ Giỗ bắt nguồn từ đâu và Tổ Nghiệp là ai. Bởi lẽ đó, đừng bỏ qua những kiến thức hữu ích được cập nhật trong bài viết này bạn nhé!
+Giỗ Tổ diễn ra vào ngày nào thì hầu như mọi người trong ngành hay ngoài ngành đều biết. Tuy nhiên, trên thực tế rất ít ai biết được nguồn gốc lễ Giỗ bắt nguồn từ đâu và [Bà Tổ nghề may là ai](https://github.com/GiangGiaLinh/GiangGiaLinh.github.io/wiki/Truy%E1%BB%81n-Thuy%E1%BA%BFt-T%E1%BB%95-Nghi%E1%BB%87p-V%C3%A0-B%C3%A0-T%E1%BB%95-Ngh%E1%BB%81-May). Bởi lẽ đó, đừng bỏ qua những kiến thức hữu ích được cập nhật trong bài viết này bạn nhé!
 
 ## Ngày Giỗ Tổ Nghề May
 Vào ngày 12 tháng 12 hằng năm, những người thợ may hay người kinh doanh trong lĩnh vực may mặc thường thành kính sắm lễ Giỗ tổ nghề may để cung kính tưởng nhớ các vị tiền bối có công lưu truyền thủ nghệ.
