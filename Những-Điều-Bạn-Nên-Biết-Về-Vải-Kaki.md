@@ -1,4 +1,4 @@
-Trong may mặc hiện nay, vải kaki đóng giữ vai trò quan trọng là nguyên liệu của rất nhiều sản phẩm. Vậy bạn đã biết những gì về chất liệu này. Cùng tìm hiểu chi tiết về vải kaki ngay nào!
+Trong may mặc hiện nay, [vải kaki](https://github.com/GiangGiaLinh/GiangGiaLinh.github.io/wiki/Nh%E1%BB%AFng-%C4%90i%E1%BB%81u-B%E1%BA%A1n-N%C3%AAn-Bi%E1%BA%BFt-V%E1%BB%81-V%E1%BA%A3i-Kaki) đóng giữ vai trò quan trọng là nguyên liệu của rất nhiều sản phẩm. Vậy bạn đã biết những gì về chất liệu này. Cùng tìm hiểu chi tiết về vải kaki ngay nào!
 
 ## Vải Kaki Là Gì?
 Vải kaki là chất liệu vải được dệt từ 100% cotton hoặc sợi pha cotton kết hợp sợi tổng hợp. Vải kaki có mình vải khá dài và cứng cáp. Với thành phần cotton trong sợi vải được dệt chắc chắn mang đến cảm giác mát mẻ, thoáng mát và tiện dụng cho người mặc.
