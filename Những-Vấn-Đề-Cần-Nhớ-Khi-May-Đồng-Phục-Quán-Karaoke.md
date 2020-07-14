@@ -1,4 +1,4 @@
-Bạn đang có nhu cầu may đồng phục quán karaoke để phục vụ cho hoạt động kinh doanh của mình. Vậy đừng bỏ qua những thông tin hữu ích được cập nhật trong bài viết này nhé!
+Bạn đang có nhu cầu [may đồng phục quán karaoke](https://github.com/GiangGiaLinh/GiangGiaLinh.github.io/wiki/Nh%E1%BB%AFng-V%E1%BA%A5n-%C4%90%E1%BB%81-C%E1%BA%A7n-Nh%E1%BB%9B-Khi-May-%C4%90%E1%BB%93ng-Ph%E1%BB%A5c-Qu%C3%A1n-Karaoke) để phục vụ cho hoạt động kinh doanh của mình. Vậy đừng bỏ qua những thông tin hữu ích được cập nhật trong bài viết này nhé!
 
 ## Lựa Chọn Đồng Phục Quán Karaoke Cần Chú Ý Gì?
 ### Chọn lựa áo đồng phục quán karaoke đẹp thì phải tìm một đội ngũ thiết kế giỏi
