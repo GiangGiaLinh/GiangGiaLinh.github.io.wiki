@@ -1,4 +1,4 @@
-May đồng phục quán nhậu là rất cần thiết để tạo ấn tượng cũng như thể hiện sự chuyên nghiệp cho đơn vị kinh doanh của bạn. Cùng tìm hiểu chi tiết về lợi ích mà những bộ đồng phục quán nhậu mang lại nhé!
+[May đồng phục quán nhậu](https://github.com/GiangGiaLinh/GiangGiaLinh.github.io/wiki/Nh%E1%BB%AFng-%C4%90i%E1%BB%81u-B%E1%BA%A1n-N%C3%AAn-Bi%E1%BA%BFt-V%E1%BB%81-%C4%90%E1%BB%93ng-Ph%E1%BB%A5c-Qu%C3%A1n-Nh%E1%BA%ADu) là rất cần thiết để tạo ấn tượng cũng như thể hiện sự chuyên nghiệp cho đơn vị kinh doanh của bạn. Cùng tìm hiểu chi tiết về lợi ích mà những bộ đồng phục quán nhậu mang lại nhé!
 
 ## May Đồng Phục Quán Nhậu Có Những Lợi Ích Gì?
 * Đồng phục quán nhậu nói riêng và các loại hình đồng phục công ty khác nói chung chính là bộ mặt của một thương hiệu, giúp khách hàng ấn tượng ngay từ cái nhìn đầu tiên. Từ đó nó góp phần thúc đẩy nhận thức của khách hàng về một dịch vụ chuyên nghiệp.
