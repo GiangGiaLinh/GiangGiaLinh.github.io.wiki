@@ -1,4 +1,4 @@
-Phong cách áo raglan có lẽ là áo tên khá quen thuộc với các teen ngày nay. Bạn có biết đây là kiểu áo hot nhất trong thời trang đồng phục hiện nay. Cùng tìm hiểu chi tiết về xu hướng áo này nhé!
+Phong cách [áo raglan](https://github.com/GiangGiaLinh/GiangGiaLinh.github.io/wiki/Nh%E1%BB%AFng-%C4%90i%E1%BB%81u-B%E1%BA%A1n-N%C3%AAn-Bi%E1%BA%BFt-V%E1%BB%81-Ki%E1%BB%83u-%C3%81o-Raglan) có lẽ là áo tên khá quen thuộc với các teen ngày nay. Bạn có biết đây là kiểu áo hot nhất trong thời trang đồng phục hiện nay. Cùng tìm hiểu chi tiết về xu hướng áo này nhé!
 
 ## Áo Raglan Là Gì?
 ✓ Được ứng dụng linh hoạt trong các mẫu thiết kế thời trang nhờ sự độc đáo riêng, phong cách áo raglan đã mang đến làm gió mới làm chao đảo thị trường thời trang. 
