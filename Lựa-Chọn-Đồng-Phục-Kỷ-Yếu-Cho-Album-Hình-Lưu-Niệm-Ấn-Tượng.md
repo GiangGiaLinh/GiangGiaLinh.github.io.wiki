@@ -1,4 +1,4 @@
- Không chỉ mang ý nghĩa là những bức ảnh lưu niệm, ảnh kỷ yếu tốt nghiệp cũng là dịp để các bạn đánh dấu sự trưởng thành của mình sau nhiều năm phấn đấu, học tập dưới mái trường thân yêu.Và bạn đang phân vân không biết nên chọn đồng phục kỷ yếu nào. Đọc ngay những chia sẻ ở đây để có thông tin hữu ích cho mình nhé!
+ Không chỉ mang ý nghĩa là những bức ảnh lưu niệm, ảnh kỷ yếu tốt nghiệp cũng là dịp để các bạn đánh dấu sự trưởng thành của mình sau nhiều năm phấn đấu, học tập dưới mái trường thân yêu.Và bạn đang phân vân không biết nên chọn [đồng phục kỷ yếu](https://github.com/GiangGiaLinh/GiangGiaLinh.github.io/wiki/L%E1%BB%B1a-Ch%E1%BB%8Dn-%C4%90%E1%BB%93ng-Ph%E1%BB%A5c-K%E1%BB%B7-Y%E1%BA%BFu-Cho-Album-H%C3%ACnh-L%C6%B0u-Ni%E1%BB%87m-%E1%BA%A4n-T%C6%B0%E1%BB%A3ng) nào. Đọc ngay những chia sẻ ở đây để có thông tin hữu ích cho mình nhé!
 
 ## Các Loại Đồng Phụp Chụp Kỷ Yếu Phổ Biến Nhất
 ✓ Trào lưu kỷ yếu xuất hiện và ngày càng trở nên quen thuộc với tất cả mọi người. Đây là một hình thức giúp lưu giữ tất cả những kỷ niệm, những giây phút tươi đẹp hay những khoảnh khắc đáng nhớ thông qua những bức hình.
