@@ -1,4 +1,4 @@
-Bạn đang có ý định may tạp dề nhân viên phục vụ để hỗ trợ tốt nhất cho hoạt động kinh doanh của mình. Vậy còn chần chừ gì nữa mà không đọc ngay những thông tin được chia sẻ dưới đây chứ!
+Bạn đang có ý định may [tạp dề nhân viên phục vụ](https://github.com/GiangGiaLinh/GiangGiaLinh.github.io/wiki/Kinh-Nghi%E1%BB%87m-May-T%E1%BA%A1p-D%E1%BB%81-Nh%C3%A2n-Vi%C3%AAn-Ph%E1%BB%A5c-V%E1%BB%A5) để hỗ trợ tốt nhất cho hoạt động kinh doanh của mình. Vậy còn chần chừ gì nữa mà không đọc ngay những thông tin được chia sẻ dưới đây chứ!
 
 ## Nên Chọn Tạp Dề Phục Vụ Như Thế Nào
 ### Chất liệu vải
