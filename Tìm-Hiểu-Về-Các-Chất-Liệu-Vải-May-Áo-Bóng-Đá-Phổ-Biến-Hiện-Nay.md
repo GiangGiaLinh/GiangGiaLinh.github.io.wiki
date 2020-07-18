@@ -1,4 +1,4 @@
-Nếu bạn là một fan của bộ môn thể thao vua thì đừng bỏ qua những thông tin cập nhật về chất liệu vải may áo bóng đá đang được sử dụng phổ biến nhất hiện nay nhé. Cùng tìm hiểu xem đó là những loại vải nào nhé!
+Nếu bạn là một fan của bộ môn thể thao vua thì đừng bỏ qua những thông tin cập nhật về [chất liệu vải may áo bóng đá](https://github.com/GiangGiaLinh/GiangGiaLinh.github.io/wiki/T%C3%ACm-Hi%E1%BB%83u-V%E1%BB%81-C%C3%A1c-Ch%E1%BA%A5t-Li%E1%BB%87u-V%E1%BA%A3i-May-%C3%81o-B%C3%B3ng-%C4%90%C3%A1-Ph%E1%BB%95-Bi%E1%BA%BFn-Hi%E1%BB%87n-Nay) đang được sử dụng phổ biến nhất hiện nay nhé. Cùng tìm hiểu xem đó là những loại vải nào nhé!
 
 ## Tạo Sao Cần Biết Về Chất Liệu Vải Áo Bóng Đá?
 Muốn mua được những bộ quần áo bóng đá đẹp, rẻ và đúng với nhu cầu của mình, bạn cần phải biết về những chất liệu vải thường được dùng để may áo bóng đá.
