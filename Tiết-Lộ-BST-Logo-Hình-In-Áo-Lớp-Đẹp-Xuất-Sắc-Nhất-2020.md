@@ -1,4 +1,4 @@
-Rất nhiều bạn đang muốn tìm kiếm những hình ảnh logo áo lớp đẹp cho đồng phục. Nếu đây cũng là điều mà bạn đang quan tâm, đừng bỏ qua những gợi ý dưới đây nhé!
+Rất nhiều bạn đang muốn tìm kiếm những hình ảnh [logo áo lớp đẹp](https://github.com/GiangGiaLinh/GiangGiaLinh.github.io/wiki/Ti%E1%BA%BFt-L%E1%BB%99-BST-Logo-H%C3%ACnh-In-%C3%81o-L%E1%BB%9Bp-%C4%90%E1%BA%B9p-Xu%E1%BA%A5t-S%E1%BA%AFc-Nh%E1%BA%A5t-2020) cho đồng phục. Nếu đây cũng là điều mà bạn đang quan tâm, đừng bỏ qua những gợi ý dưới đây nhé!
 
 ## 1. Hình In Áo Lớp Là Gì?
 Hình in áo lớp là các họa tiết được thiết kế với những ý nghĩa khác nhau nhằm tôn vinh chiếc áo đồng phục, góp phần truyền đạt những thông điệp mà một tập thể lớp muốn nhắc đến. Tùy theo nhu cầu, sở thích của mỗi người mà hình in áo lớp cũng khác nhau, từ những hình đơn giản với gam màu đơn cho đến những mẫu phức tạp đa màu sắc.
