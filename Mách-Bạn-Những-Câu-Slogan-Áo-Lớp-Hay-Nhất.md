@@ -1,4 +1,4 @@
-Lựa chọn slogan áo lớp mà một vấn đề luôn khiến nhiều tập thể đau đầu. Trước vấn đề đó, nội dung chia sẻ hôm nay mình sẽ giúp bạn có thêm những thông tin thật hữu ích để tìm ra cho lớp mình một câu slogan hay ấn tượng nhất.
+Lựa chọn [slogan áo lớp](https://github.com/GiangGiaLinh/GiangGiaLinh.github.io/wiki/M%C3%A1ch-B%E1%BA%A1n-Nh%E1%BB%AFng-C%C3%A2u-Slogan-%C3%81o-L%E1%BB%9Bp-Hay-Nh%E1%BA%A5t) mà một vấn đề luôn khiến nhiều tập thể đau đầu. Trước vấn đề đó, nội dung chia sẻ hôm nay mình sẽ giúp bạn có thêm những thông tin thật hữu ích để tìm ra cho lớp mình một câu slogan hay ấn tượng nhất.
 
 ## 1. Những Câu Slogan Áo Lớp Bằng Tiếng Anh Ngắn Gọn
 Nếu tập thể lớp bạn muốn tìm kiếm những câu slogan áo lớp bằng tiếng anh ngắn gọn để thiết kế cho áo đồng phục, hãy tham khảo BST slogan tiếng anh cực chất dưới đây nhé:
