@@ -1,4 +1,4 @@
-Cùng khám phá đồng phục các trường Đại học tại Đà Nẵng xem có gì thú vị hay không bạn nhé!
+Cùng khám phá [đồng phục các trường đại học tại Đà Nẵng](https://github.com/GiangGiaLinh/GiangGiaLinh.github.io/wiki/Nh%E1%BB%AFng-%C4%90i%E1%BB%81u-Th%C3%BA-V%E1%BB%8B-V%E1%BB%81-%C4%90%E1%BB%93ng-Ph%E1%BB%A5c-C%C3%A1c-Tr%C6%B0%E1%BB%9Dng-%C4%90%E1%BA%A1i-H%E1%BB%8Dc-T%E1%BA%A1i-%C4%90%C3%A0-N%E1%BA%B5ng) xem có gì thú vị hay không bạn nhé!
 
 ## 1. Đồng Phục Trường Đại Học Duy Tân Đà Nẵng
 
